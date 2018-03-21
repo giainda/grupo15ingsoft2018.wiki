@@ -1,0 +1,1 @@
+Miércoles 21/3/2018 15:50 Reunión para analizar las respuestas obtenidas en primer entrevista y primeros planteamientos de SRS, donde surgieron nuevas preguntas para próximas entrevistas
