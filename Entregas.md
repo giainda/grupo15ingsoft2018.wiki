@@ -7,4 +7,4 @@
 
 # Entrega 2
 
-[DER](https://drive.google.com/file/d/1AEoQBGohNvOlC_6py9HLK8rR_GYe2GQy/view?usp=sharing)
+[DER](https://drive.google.com/file/d/13CfY8SfqyVpLaAGPWOQP7cBT5Cz5L1Rt/view?usp=sharing)
