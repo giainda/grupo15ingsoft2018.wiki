@@ -3,7 +3,9 @@
 
  [Entrevista 2](https://drive.google.com/file/d/18spbN9ddBlXwfNyvhehO0eiQqi5Q9RaT/view?usp=sharing)
 
- [SRS](https://drive.google.com/file/d/1vTKpWqj0ZvUoiwB5iGZoKJlMHHRkSsXi/view?usp=sharing)
+ [SRS v1](https://drive.google.com/file/d/1vTKpWqj0ZvUoiwB5iGZoKJlMHHRkSsXi/view?usp=sharing)
+
+ [SRS v2](https://drive.google.com/file/d/1rciTda5uxd_nU295aItOw5VsFy7YwdSj/view?usp=sharing)
 
 # Entrega 2
 
