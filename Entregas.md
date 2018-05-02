@@ -10,3 +10,9 @@
 # Entrega 2
 
 [DER](https://drive.google.com/file/d/13CfY8SfqyVpLaAGPWOQP7cBT5Cz5L1Rt/view?usp=sharing)
+
+# Entrega 3
+
+[PGP](https://drive.google.com/file/d/1kxZ1dAI2VeMyKC_uS4s-pEIyrvINAr5M/view?usp=sharing)
+
+[Administración del Tratamiento de Riesgos](https://drive.google.com/file/d/1wEbJRxCrNytAB8_XV2Nz0N9MnxPxdL7R/view?usp=sharing)
