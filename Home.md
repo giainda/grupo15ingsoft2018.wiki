@@ -1,5 +1,8 @@
 Empresa: Fifteen Software.
-Miembros: Maximiliano Gialleonardo Indart, Scrum master , ( giainda@gmail.com )
+
+Miembros: 
+
+          Maximiliano Gialleonardo Indart, Scrum master , ( giainda@gmail.com )
 
           Emanuel Gialleonardo Indart, Desarrollador, ( manugiainda@gmail.com )
 
