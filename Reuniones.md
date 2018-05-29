@@ -8,4 +8,8 @@ Creación de la base de datos y organización de los elementos de trabajo necesa
 
 # Martes 15/05/2018
 
-Reunión de seguimiento de los avances en el desarrollo del proyecto, modificación del código por cambios de ultimo momento 
+Reunión de seguimiento de los avances en el desarrollo del proyecto, modificación del código por cambios de ultimo momento
+
+# Martes 29/05/2018
+
+Reunión para revisión y corrección de la DEMO 1 
