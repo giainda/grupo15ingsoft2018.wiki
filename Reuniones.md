@@ -13,3 +13,7 @@ Reunión de seguimiento de los avances en el desarrollo del proyecto, modificaci
 # Martes 29/05/2018
 
 Reunión para revisión y corrección de la DEMO 1 
+
+# Martes 12/06/2018
+
+Reunión de planificación, actualización de las historias de usuario y desarrollo de dichas historias.
