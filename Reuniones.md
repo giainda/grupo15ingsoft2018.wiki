@@ -21,3 +21,7 @@ Reunión de planificación, actualización de las historias de usuario y desarro
 # Martes 10/07/2018
 
 Reunión de planificación, actualización de las historias de usuario y desarrollo de dichas historias.
+
+# Miércoles 01/08/2018
+
+Reunión para la finalización del proyecto y preparación de la DEMO 3 
